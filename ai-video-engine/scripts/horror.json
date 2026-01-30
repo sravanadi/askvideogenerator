@@ -1,0 +1,24 @@
+{
+    "genre": "horror",
+    "title": "The Whispering Echo",
+    "scenes": [
+        {
+            "text": "The floorboards creaked under the weight of something unseen.",
+            "duration": 6,
+            "visual_prompt": "Low-angle shot of a dark, dusty hallway with flickering lights.",
+            "voice_style": "Low, raspy, trembling"
+        },
+        {
+            "text": "A cold breath touched the back of her neck in the silent room.",
+            "duration": 5,
+            "visual_prompt": "Extreme close-up of an eye widening in terror as a shadow passes behind.",
+            "voice_style": "Whispering, chilling"
+        },
+        {
+            "text": "Run. It's behind you.",
+            "duration": 3,
+            "visual_prompt": "Fast-paced handheld camera footage of someone running through a dense forest at night.",
+            "voice_style": "Desperate, frantic"
+        }
+    ]
+}

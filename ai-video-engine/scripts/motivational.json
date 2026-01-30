@@ -1,0 +1,18 @@
+{
+    "genre": "motivational",
+    "title": "Unleash Your Potential",
+    "scenes": [
+        {
+            "text": "The only limit to our realization of tomorrow is our doubts of today.",
+            "duration": 5,
+            "visual_prompt": "Cinematic shot of a person standing on a mountain peak at sunrise, arms wide open.",
+            "voice_style": "Inspirational, steady, powerful"
+        },
+        {
+            "text": "Believe you can and you're halfway there.",
+            "duration": 4,
+            "visual_prompt": "Close-up of a runner crossing the finish line with a determined expression.",
+            "voice_style": "Encouraging, energetic"
+        }
+    ]
+}

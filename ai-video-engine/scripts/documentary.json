@@ -1,0 +1,18 @@
+{
+    "genre": "documentary",
+    "title": "The Infinite Deep",
+    "scenes": [
+        {
+            "text": "In the depths of the ocean, life thrives in ways we are only beginning to understand.",
+            "duration": 7,
+            "visual_prompt": "Stunning bioluminescent creatures glowing in the pitch-black deep sea.",
+            "voice_style": "Calm, authoritative, smooth"
+        },
+        {
+            "text": "These ancient coral reefs are home to a quarter of all marine species.",
+            "duration": 6,
+            "visual_prompt": "Wide drone shot of a vibrant, colorful coral reef teeming with fish.",
+            "voice_style": "Educational, rhythmic"
+        }
+    ]
+}

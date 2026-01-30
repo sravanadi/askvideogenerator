@@ -1,0 +1,48 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ComfyUI
+ai-video-engine/comfyui/venv/
+ai-video-engine/comfyui/models/
+ai-video-engine/comfyui/output/
+ai-video-engine/comfyui/input/
+ai-video-engine/comfyui/temp/
+ai-video-engine/comfyui/*.log
+ai-video-engine/comfyui/nohup.out
+ai-video-engine/comfyui/custom_nodes/
+
+# Specific Custom Nodes that should probably be cloned/managed separately or included as submodules
+# But for now we exclude them if they were git cloned
+# ai-video-engine/comfyui/custom_nodes/ComfyUI-WanVideoWrapper/
+# ai-video-engine/comfyui/custom_nodes/ComfyUI-GGUF/
+
+# Audio/Voice
+ai-video-engine/audio/voice/piper/
+ai-video-engine/audio/voice/*.wav
+ai-video-engine/audio/voice/models/
+
+# Captions
+ai-video-engine/captions/*.srt
+ai-video-engine/captions/*.mp4
+
+# Assembly
+ai-video-engine/assembly/temp_*
+ai-video-engine/assembly/concat_list.txt
+
+# Storage
+storage/final_videos/*.mp4
+storage/temp/
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
